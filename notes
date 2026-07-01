@@ -1,0 +1,30 @@
+home 
+about 
+contact 
+ham ye teeno page bnayebge or home ko click karenge to home ka child page open ho jana chahiye 
+yadi about par click karenge to about  page click ho jana chahiye 
+
+
+jiske liye command chalayenge   
+npm i react-router-dom  ==> command 
+
+how to check => dependenci me jakar check kaarenge 
+
+yadi mai chahti hu ki mera bydifauld home page hi open rahe jisake liye index ka use karenge 
+
+        <Route index element={<Home/>}/>  => like this 
+
+        
+ ====================  notes of layout page  =======================
+
+ line 1 =>   import { Link , Outlet } from "react-router-dom";
+
+ish line ka matlab 
+import 
+
+
+
+===============================================================================================================
+
+
+
